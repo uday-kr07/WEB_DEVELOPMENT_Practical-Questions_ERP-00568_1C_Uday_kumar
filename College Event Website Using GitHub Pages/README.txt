@@ -19,7 +19,7 @@ PUBLISH WITH GITHUB PAGES
 6. Under Build and deployment, choose Deploy from a branch.
 7. Select Branch: main and Folder: /(root), then click Save.
 8. Wait for the Pages deployment to finish. The published address will be:
-   https://YOUR-USERNAME.github.io/college-event-website/
+   https://github.com/uday-kr07/WEB_DEVELOPMENT_Practical-Questions_ERP-00568_1C_Uday_kumar
    Replace YOUR-USERNAME with your GitHub username.
 9. Open the published address and test the navigation links, banner image, email/phone links and mobile layout.
 
