@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+  <title id="title">Campus festival illustration</title>
+  <desc id="desc">A colorful stage with spotlights, music notes, stars and celebrating students.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#2457a7"/><stop offset="1" stop-color="#14213d"/></linearGradient>
+    <linearGradient id="stage" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#ff9f1c"/><stop offset="1" stop-color="#ffbf69"/></linearGradient>
+  </defs>
+  <rect x="20" y="20" width="600" height="380" rx="28" fill="url(#bg)"/>
+  <circle cx="115" cy="90" r="45" fill="#ff9f1c" opacity=".95"/>
+  <circle cx="530" cy="85" r="29" fill="#6dd3ce"/>
+  <path d="M70 220 L180 70 L245 220Z" fill="#ffffff" opacity=".13"/>
+  <path d="M570 220 L460 70 L395 220Z" fill="#ffffff" opacity=".13"/>
+  <path d="M90 265 H550 L590 350 H50Z" fill="url(#stage)"/>
+  <rect x="145" y="220" width="350" height="42" rx="10" fill="#ffffff" opacity=".95"/>
+  <text x="320" y="248" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#14213d">CAMPUS FEST</text>
+  <g fill="#ffffff">
+    <path d="M180 155 l8 19 20 1-15 13 5 20-18-11-18 11 5-20-15-13 20-1Z"/>
+    <path d="M455 145 l6 14 15 1-12 10 4 15-13-8-13 8 4-15-12-10 15-1Z"/>
+    <circle cx="270" cy="115" r="7"/><circle cx="365" cy="100" r="6"/><circle cx="415" cy="190" r="5"/>
+  </g>
+  <g stroke="#6dd3ce" stroke-width="7" stroke-linecap="round" fill="none">
+    <path d="M245 205 Q225 170 240 150"/><path d="M395 205 Q415 170 400 150"/>
+  </g>
+  <g fill="#ffbf69">
+    <circle cx="220" cy="210" r="19"/><circle cx="320" cy="192" r="20"/><circle cx="420" cy="210" r="19"/>
+  </g>
+  <g fill="#6dd3ce"><path d="M192 290 q28-38 56 0v40h-56Z"/><path d="M290 270 q30-42 60 0v60h-60Z"/><path d="M392 290 q28-38 56 0v40h-56Z"/></g>
+  <g fill="#ffffff" font-family="Arial, sans-serif" font-weight="700"><text x="320" y="375" text-anchor="middle" font-size="17" letter-spacing="4">LEARN • CREATE • CELEBRATE</text></g>
+</svg>

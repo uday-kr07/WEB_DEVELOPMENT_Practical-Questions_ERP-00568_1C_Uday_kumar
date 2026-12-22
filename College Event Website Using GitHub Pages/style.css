@@ -1,0 +1,93 @@
+:root {
+    --navy: #14213d;
+    --blue: #2457a7;
+    --orange: #ff9f1c;
+    --cream: #f7f8fc;
+    --text: #263247;
+    --muted: #667085;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    color: var(--text);
+    background: #ffffff;
+}
+a { color: inherit; }
+.site-header { background: var(--navy); color: #ffffff; }
+.navbar {
+    width: min(1100px, 90%);
+    min-height: 68px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+.brand { color: #ffffff; font-weight: 800; letter-spacing: 1.2px; text-decoration: none; }
+.nav-links { display: flex; gap: 24px; }
+.nav-links a { color: #ffffff; text-decoration: none; font-size: 0.95rem; }
+.nav-links a:hover, .footer a:hover { color: var(--orange); }
+.hero {
+    min-height: 430px;
+    padding: 55px max(5%, calc((100% - 1100px) / 2));
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    align-items: center;
+    gap: 36px;
+    background: linear-gradient(120deg, #edf3ff, #fff7e9);
+}
+.hero-content { max-width: 570px; }
+.eyebrow { margin: 0 0 10px; color: var(--blue); font-weight: 800; font-size: 0.78rem; letter-spacing: 2px; }
+h1 { margin: 0; color: var(--navy); font-size: clamp(2.5rem, 6vw, 4.5rem); line-height: 1.05; }
+h1 span { color: var(--blue); }
+.hero-text { margin: 20px 0 26px; color: var(--muted); font-size: 1.1rem; }
+.button {
+    display: inline-block;
+    padding: 12px 22px;
+    border-radius: 7px;
+    background: var(--blue);
+    color: #ffffff;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background 0.2s, transform 0.2s;
+}
+.button:hover { background: var(--navy); transform: translateY(-2px); }
+.hero-image { width: 100%; max-width: 470px; justify-self: end; }
+.section { width: min(1000px, 90%); margin: 0 auto; padding: 72px 0; }
+h2 { margin: 0 0 18px; color: var(--navy); font-size: clamp(1.8rem, 4vw, 2.5rem); line-height: 1.2; }
+.about { display: grid; grid-template-columns: 1fr 0.9fr; gap: 48px; align-items: center; }
+.about p:not(.eyebrow) { color: var(--muted); }
+.event-details { display: grid; gap: 12px; }
+.detail-card { padding: 17px 20px; border: 1px solid #e0e6f0; border-left: 4px solid var(--orange); border-radius: 8px; background: var(--cream); }
+.detail-label { display: block; margin-bottom: 4px; color: var(--muted); font-size: 0.72rem; font-weight: 800; letter-spacing: 1.4px; }
+.detail-card strong { color: var(--navy); }
+.schedule-section { max-width: none; padding: 72px max(5%, calc((100% - 1000px) / 2)); background: var(--cream); }
+.schedule-list { max-width: 850px; }
+.schedule-item { display: grid; grid-template-columns: 130px 1fr; gap: 20px; padding: 20px 0; border-bottom: 1px solid #dfe4ed; }
+.schedule-item:last-child { border-bottom: 0; }
+.schedule-item time { color: var(--blue); font-weight: 800; }
+.schedule-item h3 { margin: 0 0 4px; color: var(--navy); }
+.schedule-item p { margin: 0; color: var(--muted); }
+.contact-section { padding: 72px 5%; text-align: center; background: #eaf0fb; }
+.contact-section > p:not(.eyebrow) { color: var(--muted); }
+.contact-links { display: flex; justify-content: center; flex-wrap: wrap; gap: 14px 28px; margin: 22px 0; }
+.contact-links a { color: var(--blue); font-weight: 700; }
+.contact-links a:hover { color: var(--navy); }
+.replace-note { font-size: 0.85rem; }
+.footer { padding: 20px 5%; display: flex; justify-content: space-between; gap: 16px; background: var(--navy); color: #ffffff; font-size: 0.9rem; }
+.footer p { margin: 0; }
+.footer a { color: #ffffff; text-decoration: none; }
+
+@media (max-width: 700px) {
+    .navbar { padding: 14px 0; align-items: flex-start; flex-direction: column; }
+    .nav-links { flex-wrap: wrap; gap: 14px; }
+    .hero { grid-template-columns: 1fr; padding-top: 48px; text-align: center; }
+    .hero-image { max-width: 360px; justify-self: center; }
+    .about { grid-template-columns: 1fr; gap: 24px; }
+    .schedule-item { grid-template-columns: 1fr; gap: 5px; }
+    .footer { align-items: center; flex-direction: column; text-align: center; }
+}
